@@ -1,0 +1,19 @@
+REFLUX V9 - NOTAS DA VERSAO
+===========================
+
+1. CONTEUDO VAZIO (RESOLVIDO):
+   A indexacao agora e automatica. Se o banco estiver vazio, o addon buscara os dados do RedeCanais no primeiro acesso.
+
+2. SEM TMDB (RESOLVIDO):
+   O addon nao depende mais obrigatoriamente da chave TMDB para mostrar conteudo.
+
+3. BYPASS CLOUDFLARE (NOVO):
+   Se o RedeCanais estiver em modo "Under Attack", o addon pode ser bloqueado (403).
+   Para resolver:
+   - Abra o site https://redecanais.cafe no seu Chrome.
+   - Resolva o desafio do Cloudflare.
+   - No console do navegador (F12), digite: document.cookie
+   - Copie o resultado e cole no .env no campo CLOUDFLARE_COOKIE.
+
+4. BUSCA:
+   A busca no Stremio (ex: Peaky Blinders) agora funciona corretamente pois os dados sao indexados localmente.
